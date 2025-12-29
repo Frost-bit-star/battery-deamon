@@ -6,6 +6,20 @@ Designed for developers, hackers, and power users who run long Termux sessions a
 
 ---
 
+## Screenshots
+
+### 1. Battery Dashboard
+Shows the TUI with battery status, health, trend, and smart advice.
+![Dashboard](assets/Screenshot_20251229-205022~2.png)
+
+### 2. Logs View
+Displays the detailed log entries collected by the daemon.
+![Logs](assets/Screenshot_20251229-205108~2.png)
+
+### 3. Real-time Mobile Notifications
+Example of battery alerts sent as notifications on your phone.
+![Mobile Notifications](assets/Screenshot_20251229-204956~2.png)
+
 ## ✨ Features
 
 - Runs as a **background daemon**
